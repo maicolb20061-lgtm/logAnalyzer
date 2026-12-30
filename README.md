@@ -24,4 +24,13 @@ Requires CMake 3.20 or later and a C++23 compiler.
     ```
 ## How to run
 ./build/logAnalyzer <input_file> <output_directory>
+
+## Tests
+Tests are disabled by default. To build and run them:
+```
+cmake -B build-DLOGANALYZER_BUILD_TESTS=ON
+cmake --build build
+ctest --test-dir build
+```
+CMake downloads GoogleTest, so this step needs Git and an internet connection
     
